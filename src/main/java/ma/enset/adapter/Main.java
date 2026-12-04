@@ -1,6 +1,7 @@
 package ma.enset.adapter;
 
 import ma.enset.adapter.adapters.HdmiVgaAdapter;
+import ma.enset.adapter.adapters.HdmiVgaAdapterHeritage;
 
 public class Main {
     public static void main(String[] args) {
@@ -20,5 +21,11 @@ public class Main {
         System.out.println("\n===== 3. Même adaptateur, branché sur le vidéoprojecteur =====");
         adapter.setHdmi(new VideoProjecteur());
         uc.print("Présentation sur le vidéoprojecteur");
+
+        System.out.println("\n===== 4. SuperVP HDMI branché via l'adaptateur (héritage) =====");
+        HdmiVgaAdapterHeritage adapterHeritage = new HdmiVgaAdapterHeritage();
+        adapterHeritage.ajusterLuminosite(80); // méthode héritée de SuperVP
+        uc.setVga(adapterHeritage);
+        uc.print("Conférence sur le SuperVP");
     }
 }
