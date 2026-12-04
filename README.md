@@ -2,7 +2,7 @@
 
 **Réalisé par :** Chaimaa Zandar – GLSID3, ENSET Mohammedia
 **Encadrant :** Pr. Mohamed YOUSSFI
-**Vidéo de référence :** [Design Pattern Adapter – YouTube](https://www.youtube.com/watch?v=C42naMy7Wfo)
+
 
 ---
 
